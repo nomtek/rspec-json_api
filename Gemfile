@@ -16,7 +16,7 @@ gem "simplecov", "~> 1.3"
 # the gem's floor without breaking the oldest leg, and those legs install less.
 group :lint do
   gem "bundler-audit", "~> 0.9"
-  gem "rubocop", "~> 1.92"
+  gem "rubocop", "~> 1.93"
 end
 
 group :generators do
